@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Pseudo Classes and Elements</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f0f4f8;
+        }
+
+        header {
+            background: #243b64;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        main {
+            width: 85%;
+            margin: 30px auto;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #243b64;
+        }
+
+        /* Hover pseudo-class */
+        button:hover {
+            background: #426a9d;
+            color: white;
+        }
+
+        button {
+            background: #243b64;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            cursor: pointer;
+        }
+
+        /* First child pseudo-class */
+        li:first-child {
+            color: #2878b5;
+            font-weight: bold;
+        }
+
+        /* Last child pseudo-class */
+        li:last-child {
+            color: green;
+        }
+
+        /* Before pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+        }
+
+        /* After pseudo-element */
+        h2::after {
+            content: " ✓";
+            color: green;
+        }
+
+        /* First letter pseudo-element */
+        .description::first-letter {
+            font-size: 30px;
+            color: #2878b5;
+            font-weight: bold;
+        }
+
+        /* Selection pseudo-element */
+        p::selection {
+            background: yellow;
+            color: black;
+        }
+
+        /* Focus pseudo-class */
+        input:focus {
+            border: 2px solid #2878b5;
+            outline: none;
+        }
+
+        input {
+            padding: 10px;
+            border: 1px solid #aaa;
+        }
+
+        footer {
+            background: #243b64;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CSS Pseudo Classes and Elements</h1>
+    <p>Learn Interactive CSS Styling</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>Introduction</h2>
+
+        <p class="description">
+            CSS pseudo-classes are used to define
+            special states of HTML elements.
+            Pseudo-elements are used to style
+            specific parts of an element.
+        </p>
+    </section>
+
+    <section>
+        <h2>My Hobbies</h2>
+
+        <ul>
+            <li>Learning Programming</li>
+            <li>Exploring Technology</li>
+            <li>Reading Books</li>
+            <li>Photography</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Hover Effect</h2>
+
+        <p>Move your mouse over the button to see
+           the hover effect.</p>
+
+        <button type="button">Explore More</button>
+    </section>
+
+    <section>
+        <h2>Focus Effect</h2>
+
+        <p>Click inside the input field.</p>
+
+        <input type="text" placeholder="Enter your name">
+    </section>
+
+    <section>
+        <h2>Student Information</h2>
+
+        <p>Name: Raima Malhotra</p>
+        <p>Roll Number: 2610990008</p>
+        <p>Group: G5</p>
+        <p>Branch: CSE Core</p>
+        <p>University: Chitkara University</p>
+    </section>
+
+</main>
+
+<footer>
+    <p>Created by Raima Malhotra | G5</p>
+    <p>Chitkara University | CSE Core</p>
+</footer>
+
+</body>
+</html>

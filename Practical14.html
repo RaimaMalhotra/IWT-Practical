@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Menu</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #8b351f;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        .menu {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: stretch;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 40px 20px;
+        }
+
+        .food-card {
+            background: white;
+            width: 250px;
+            flex: 1 1 220px;
+            max-width: 300px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .food-card h2 {
+            color: #8b351f;
+        }
+
+        .price {
+            font-weight: bold;
+            font-size: 20px;
+        }
+
+        button {
+            background: #8b351f;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #8b351f;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Food Corner</h1>
+    <p>Delicious Food Menu</p>
+</header>
+
+<main class="menu">
+
+    <div class="food-card">
+        <img src="https://placehold.co/300x160/8b351f/ffffff?text=Pizza"
+             alt="Pizza">
+        <h2>Pizza</h2>
+        <p>Fresh and cheesy pizza.</p>
+        <p class="price">₹250</p>
+        <button type="button">Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <img src="https://placehold.co/300x160/bb7542/ffffff?text=Burger"
+             alt="Burger">
+        <h2>Burger</h2>
+        <p>Delicious vegetable burger.</p>
+        <p class="price">₹120</p>
+        <button type="button">Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <img src="https://placehold.co/300x160/537b53/ffffff?text=Pasta"
+             alt="Pasta">
+        <h2>Pasta</h2>
+        <p>Creamy and tasty pasta.</p>
+        <p class="price">₹180</p>
+        <button type="button">Order Now</button>
+    </div>
+
+    <div class="food-card">
+        <img src="https://placehold.co/300x160/9a6242/ffffff?text=Sandwich"
+             alt="Sandwich">
+        <h2>Sandwich</h2>
+        <p>Fresh vegetable sandwich.</p>
+        <p class="price">₹100</p>
+        <button type="button">Order Now</button>
+    </div>
+
+</main>
+
+<footer>
+    <p>Created by Raima Malhotra | G5</p>
+    <p>Chitkara University | CSE Core</p>
+</footer>
+
+</body>
+</html>

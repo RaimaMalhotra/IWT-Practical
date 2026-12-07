@@ -1,0 +1,157 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Animation Effects</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f0f4f8;
+        }
+
+        header {
+            background: #243b64;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        main {
+            width: 85%;
+            margin: 30px auto;
+        }
+
+        section {
+            background: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #243b64;
+        }
+
+        .card {
+            background: #e3ebf7;
+            padding: 25px;
+            width: 200px;
+            text-align: center;
+            border-radius: 10px;
+            transition: transform 0.5s, background-color 0.5s;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+            background-color: #b8d2f0;
+        }
+
+        button {
+            background: #243b64;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            cursor: pointer;
+            transition: background-color 0.4s, transform 0.4s;
+        }
+
+        button:hover {
+            background: #2878b5;
+            transform: translateY(-5px);
+        }
+
+        .rotate-box {
+            background: #d5e5fa;
+            width: 120px;
+            height: 120px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.5s;
+        }
+
+        .rotate-box:hover {
+            transform: rotate(15deg);
+        }
+
+        .animated-box {
+            background: #2878b5;
+            color: white;
+            padding: 20px;
+            width: 180px;
+            text-align: center;
+            animation: move 3s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(0);
+            }
+
+            to {
+                transform: translateX(100px);
+            }
+        }
+
+        footer {
+            background: #243b64;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>CSS Transforms and Animations</h1>
+    <p>Interactive CSS Effects</p>
+</header>
+
+<main>
+
+    <section>
+        <h2>1. Transform and Hover Effect</h2>
+
+        <div class="card">
+            <h3>Student Card</h3>
+            <p>Move your mouse over me!</p>
+        </div>
+    </section>
+
+    <section>
+        <h2>2. Button Transition</h2>
+
+        <button type="button">Explore More</button>
+    </section>
+
+    <section>
+        <h2>3. Rotation Effect</h2>
+
+        <div class="rotate-box">
+            Rotate Me
+        </div>
+    </section>
+
+    <section>
+        <h2>4. Keyframe Animation</h2>
+
+        <div class="animated-box">
+            Moving Box
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>Raima Malhotra | 2610990008 | G5</p>
+    <p>Chitkara University | CSE Core</p>
+</footer>
+
+</body>
+</html>

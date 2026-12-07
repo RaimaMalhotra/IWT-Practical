@@ -1,0 +1,112 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #edf2f7;
+            color: #333;
+        }
+
+        /* Element selector */
+        h2 {
+            color: #243b64;
+        }
+
+        /* Class selector */
+        .profile {
+            background: white;
+            padding: 25px;
+            margin: 30px auto;
+            width: 75%;
+            border-radius: 10px;
+        }
+
+        /* ID selector */
+        #student-name {
+            color: #2878b5;
+            font-size: 28px;
+        }
+
+        /* Attribute selector */
+        input[type="text"] {
+            border: 2px solid #2878b5;
+            padding: 10px;
+        }
+
+        /* Combined selector */
+        .profile p {
+            line-height: 1.8;
+        }
+
+        /* Specificity demonstration */
+        p {
+            color: gray;
+        }
+
+        .special {
+            color: green;
+        }
+
+        #unique {
+            color: red;
+        }
+
+        footer {
+            background: #243b64;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="profile">
+
+    <h1>Student Profile</h1>
+
+    <h2 id="student-name">Raima Malhotra</h2>
+
+    <p>Roll Number: 2610990008</p>
+    <p>Group: G5</p>
+    <p>Branch: CSE Core</p>
+    <p>University: Chitkara University</p>
+
+    <h2>CSS Selectors Demonstration</h2>
+
+    <p class="special">
+        This paragraph uses a class selector.
+    </p>
+
+    <p id="unique" class="special">
+        This paragraph demonstrates ID specificity.
+    </p>
+
+    <h2>Attribute Selector</h2>
+
+    <label for="email">Email:</label>
+    <input type="text" id="email"
+           value="raima0008.becse26@chitkara.edu.in">
+
+    <h2>Inheritance</h2>
+
+    <p>
+        Text inside the profile inherits the font family
+        and other inherited properties from its parent.
+    </p>
+
+</div>
+
+<footer>
+    <p>Chitkara University | CSE Core | G5</p>
+</footer>
+
+</body>
+</html>

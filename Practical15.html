@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive News Portal</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f3f8;
+        }
+
+        header {
+            background: #183153;
+            color: white;
+            text-align: center;
+            padding: 3vh 2vw;
+        }
+
+        nav {
+            background: #355780;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 30px auto;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .news {
+            background: white;
+            padding: 25px;
+            flex: 2;
+            min-width: 250px;
+            border-radius: 10px;
+        }
+
+        .sidebar {
+            background: #dce6f2;
+            padding: 25px;
+            flex: 1;
+            min-width: 200px;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: #183153;
+        }
+
+        footer {
+            background: #183153;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Tablet breakpoint */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+            }
+
+            .news, .sidebar {
+                flex: 1 1 100%;
+            }
+
+            header h1 {
+                font-size: 1.8rem;
+            }
+        }
+
+        /* Mobile breakpoint */
+        @media (max-width: 480px) {
+            nav {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            nav a {
+                display: block;
+                padding: 12px;
+            }
+
+            header h1 {
+                font-size: 1.4rem;
+            }
+
+            .container {
+                width: 95%;
+                margin: 15px auto;
+            }
+
+            .news, .sidebar {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Daily News Portal</h1>
+    <p>News from Around the World</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#technology">Technology</a>
+    <a href="#education">Education</a>
+    <a href="#sports">Sports</a>
+</nav>
+
+<main class="container">
+
+    <section class="news" id="home">
+        <h2>Latest News</h2>
+
+        <article id="technology">
+            <h3>Technology Updates</h3>
+            <p>
+                Technology is changing the world through
+                artificial intelligence, computers and innovation.
+            </p>
+        </article>
+
+        <article id="education">
+            <h3>Education News</h3>
+            <p>
+                Digital learning is helping students access
+                educational resources from anywhere.
+            </p>
+        </article>
+
+        <article id="sports">
+            <h3>Sports Updates</h3>
+            <p>
+                Sports encourage teamwork, discipline
+                and healthy competition.
+            </p>
+        </article>
+    </section>
+
+    <aside class="sidebar">
+        <h2>Trending Topics</h2>
+        <ul>
+            <li>Artificial Intelligence</li>
+            <li>Online Education</li>
+            <li>New Technology</li>
+            <li>Sports Events</li>
+        </ul>
+    </aside>
+
+</main>
+
+<footer>
+    <p>Created by Raima Malhotra | G5</p>
+    <p>Chitkara University | CSE Core</p>
+</footer>
+
+</body>
+</html>

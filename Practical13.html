@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Layout</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #edf2f7;
+            margin: 0;
+        }
+
+        header {
+            background: #243b64;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 40px;
+        }
+
+        .card {
+            width: 250px;
+            height: 320px;
+            background: white;
+            border: 2px solid #243b64;
+            padding: 20px;
+            margin: 10px;
+            box-sizing: border-box;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .card h2 {
+            color: #243b64;
+        }
+
+        .price {
+            color: #2878b5;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        button {
+            background: #243b64;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            background: #243b64;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Product Catalogue</h1>
+    <p>Explore Our Products</p>
+</header>
+
+<main class="container">
+
+    <div class="card">
+        <h2>Laptop</h2>
+        <p>High-performance laptop for students.</p>
+        <p class="price">₹45,000</p>
+        <button type="button">View Details</button>
+    </div>
+
+    <div class="card">
+        <h2>Headphones</h2>
+        <p>Comfortable headphones with clear sound.</p>
+        <p class="price">₹2,000</p>
+        <button type="button">View Details</button>
+    </div>
+
+    <div class="card">
+        <h2>Smart Watch</h2>
+        <p>Smart watch with useful features.</p>
+        <p class="price">₹3,500</p>
+        <button type="button">View Details</button>
+    </div>
+
+</main>
+
+<footer>
+    <p>Created by Raima Malhotra | 2610990008</p>
+    <p>Chitkara University | G5</p>
+</footer>
+
+</body>
+</html>
